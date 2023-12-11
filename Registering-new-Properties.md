@@ -1,5 +1,3 @@
-## Registering new Properties
-
 Below is an example of how to make new Properties available to the Editor.
 
 Here we're registering a new Property named "BorderSide", with the resolver function "getBorderSide", and two properties named "color" and "width".
