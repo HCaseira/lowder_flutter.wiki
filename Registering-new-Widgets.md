@@ -1,5 +1,3 @@
-## Registering new Widgets
-
 Below is an example of how to make new Widgets available to the Editor.
 
 Here we're registering a new Widget named "EditableText", with the resolver function "buildEditableText", and four properties named "alias", "value", "style" and "editableStyle".
