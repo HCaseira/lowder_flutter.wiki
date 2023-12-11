@@ -1,5 +1,3 @@
-## Registering new Actions
-
 Below is an example of how to make new Actions available to the Editor.
 
 Here we're registering a new Action named "Math", with the resolver function "onMath", and three properties named "input", "operation" and "value".
