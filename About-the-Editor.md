@@ -66,18 +66,85 @@ You can import a `swagger` schema from an url or a file to make `Requests` avail
 
 ![image](https://github.com/HCaseira/lowder_flutter/assets/116885206/315f7646-4143-44a5-8e21-1223d2fe9d0b)
 
-More information about `Requests` in the Solution Panel section of this document.
-
 
 ### Helpful Links
 
 A list of useful links to help you master Lowder.
 
 
+
 ## Solution Panel
+
+![image](https://github.com/HCaseira/lowder_flutter/assets/116885206/6546c30e-196e-42e8-acd0-4db21bc1d2ee)
+
+The Solution Panel is where `root nodes` are created.
+
+An individual panel for `Screens`, `Templates`, `Components` and `Requests` exist to keep your solution organized.
+
+Folders can be created to further organize you nodes.
+
+![image](https://github.com/HCaseira/lowder_flutter/assets/116885206/246a7781-d91f-4538-9bf0-f38535eda881)
+
 
 
 ## Design Panel
 
+A series of panels to build and preview a Screen's Widget tree, logic and navigation.
+
+### Screen Panel
+
+![image](https://github.com/HCaseira/lowder_flutter/assets/116885206/db1b1e55-2c8b-47a9-8a25-28fec67c7c1b)
+
+Displays the Widget tree of the selected Screen and previews it using a Flutter Web build of your app.
+
+### Action Panel
+
+![image](https://github.com/HCaseira/lowder_flutter/assets/116885206/ef1f3f65-e714-4403-a645-f6a5c4916b10)
+
+This is where you'll setup the events of a Screen's Widgets.
+
+For instance, when pressing a button execute a rest call followed by a success message and a navigation to another screen.
+
+### Navigation Panel
+
+![image](https://github.com/HCaseira/lowder_flutter/assets/116885206/937abcf2-67f6-4c69-8b9f-e9cf9e62841d)
+
+This panel allows you to quickly look at the Navigation logic of a selected Screen.
 
 ## Property Panel
+
+![image](https://github.com/HCaseira/lowder_flutter/assets/116885206/c58f128e-21f2-49dc-bcdf-e177fcf3a3b6)
+
+The panel where you can setup and customize nodes.
+All properties declared the selected node's schema will be available here.
+
+Take the example below:
+
+```dart
+registerWidget("EditableText", buildEditableText, properties: {
+  "alias": Types.string,
+  "value": Types.string,
+  "style": Types.textStyle,
+  "editableStyle": Types.textStyle,
+});
+```
+
+![image](https://github.com/HCaseira/lowder_flutter/assets/116885206/301beb09-7565-41be-acc9-66fb88d1e7bc)
+
+Notice that are more properties available than declared.
+Those are _quality of life_ properties to help you setup a Widget and keep the Widget tree cleaner.
+
+For example, the `HeroTag` wraps a Hero Widget with a given tag around this Widget, or the `Visible` when false wraps a Visibility Widget.
+
+The `BuildCondition` lets you create a decision for whether a Widget should be built. For instance, a button that is only available for admin users.
+
+You can use available objects to set a value of a property.
+For instance if you want to use a value from the screen's `state` Map on a property, set its value as `${state.<some_key>}`, or from an environment variable like `${env.<some_key>}`.
+
+![image](https://github.com/HCaseira/lowder_flutter/assets/116885206/d6a6d6e1-725a-4e18-8759-cb22c5e2bebc)
+
+## Console Panel
+
+![image](https://github.com/HCaseira/lowder_flutter/assets/116885206/3c6185b9-62c5-4efd-8907-bbac4baf724f)
+
+In the bottom of the Editor is the Console panel, where log messages and data from the Editor and the Flutter Client are displayed. 
