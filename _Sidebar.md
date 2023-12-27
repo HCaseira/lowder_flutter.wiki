@@ -14,8 +14,7 @@
 [editor_console]: https://github.com/HCaseira/lowder_flutter/wiki/The-Console-Panel
 
 
-# Model
-## Actions
+# Actions
 * [Navigate][actions_Navigate]
 * [ShowDialog][actions_ShowDialog]
 * [Pop][actions_Pop]
