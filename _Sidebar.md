@@ -14,7 +14,7 @@
 [editor_console]: https://github.com/HCaseira/lowder_flutter/wiki/The-Console-Panel
 
 # Flutter
-* [Home][flutter_main]
+* [Main.dart][flutter_main]
 * [Registering new Widgets][flutter_widgets]
 * [Registering new Actions][flutter_actions]
 * [Registering new Properties][flutter_properties]
