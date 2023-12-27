@@ -14,7 +14,9 @@
 [editor_console]: https://github.com/HCaseira/lowder_flutter/wiki/The-Console-Panel
 
 
-# Actions
+# The Model
+* [Property evaluation][model_properties]
+### Actions
 * [Navigate][actions_Navigate]
 * [ShowDialog][actions_ShowDialog]
 * [Pop][actions_Pop]
@@ -29,6 +31,7 @@
 * [Reload][actions_Reload]
 * [ReloadAll][actions_ReloadAll]
 
+[model_properties]: https://github.com/HCaseira/lowder_flutter/wiki/Property-evaluation
 [actions_Navigate]: https://github.com/HCaseira/lowder_flutter/wiki/The-Navigate-Action
 [actions_ShowDialog]: https://github.com/HCaseira/lowder_flutter/wiki/The-ShowDialog-Action
 [actions_Pop]: https://github.com/HCaseira/lowder_flutter/wiki/The-Pop-Action
