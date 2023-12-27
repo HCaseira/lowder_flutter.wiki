@@ -1,0 +1,1 @@
+Forces the current Screen to rebuild itself.
