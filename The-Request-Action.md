@@ -1,6 +1,6 @@
 Executes a REST http request, built from a Request node from the Model.
 
-Requests are convenient Model nodes describing a REST API endpoint: its path, method, query and body parameters.
+Requests are convenient Model nodes describing a REST API call: its path, method, query and body parameters.
 
 ### Properties
 
