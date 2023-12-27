@@ -27,7 +27,7 @@
 * [SetLanguage][https://github.com/HCaseira/lowder_flutter/wiki/The-SetLanguage-Action]
 * [If][https://github.com/HCaseira/lowder_flutter/wiki/The-If-Action]
 * [Reload][https://github.com/HCaseira/lowder_flutter/wiki/The-Reload-Action]
-* [ReloadList][https://github.com/HCaseira/lowder_flutter/wiki/The-ReloadList-Action]
+* [ReloadAll][https://github.com/HCaseira/lowder_flutter/wiki/The-ReloadAll-Action]
 
 # Flutter
 * [Main.dart][flutter_main]
