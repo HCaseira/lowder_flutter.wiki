@@ -34,7 +34,7 @@ void main() async {
 }
 ```
 
-You may want to create a main.dart file for each environment to make running or building easier.
+You may want to create a main.dart file for each environment to make running and building easier.
 
 You can quickly select the environment you want to use on the flutter client.
 
@@ -95,15 +95,15 @@ A series of panels to build and preview a Screen's Widget tree, logic and naviga
 
 ![image](https://github.com/HCaseira/lowder_flutter/assets/116885206/db1b1e55-2c8b-47a9-8a25-28fec67c7c1b)
 
-Displays the Widget tree of the selected Screen and previews it using a Flutter Web build of your app.
+The panel to build the Widget tree for the selected Screen and preview it using a Flutter Web build of your app.
 
 ### Action Panel
 
 ![image](https://github.com/HCaseira/lowder_flutter/assets/116885206/ef1f3f65-e714-4403-a645-f6a5c4916b10)
 
-This is where you'll setup the events of a Screen's Widgets.
+This is where you'll configure the events of a Screen's Widgets.
 
-For instance, when pressing a button execute a rest call followed by a success message and a navigation to another screen.
+For example, when pressing a button, preform a REST call followed by a success message and navigation to another screen.
 
 ### Navigation Panel
 
@@ -116,7 +116,7 @@ This panel allows you to quickly look at the Navigation logic of a selected Scre
 ![image](https://github.com/HCaseira/lowder_flutter/assets/116885206/c58f128e-21f2-49dc-bcdf-e177fcf3a3b6)
 
 The panel where you can setup and customize nodes.
-All properties declared the selected node's schema will be available here.
+All properties declared on the selected node's schema will be available here.
 
 Take the example below:
 
@@ -129,12 +129,14 @@ registerWidget("EditableText", buildEditableText, properties: {
 });
 ```
 
+We're registering a Widget called _EditableText_ with four properties called _alias_, _value_, _style_ and _editableStyle_.
+
 ![image](https://github.com/HCaseira/lowder_flutter/assets/116885206/301beb09-7565-41be-acc9-66fb88d1e7bc)
 
 Notice that are more properties available than declared.
-Those are _quality of life_ properties to help you setup a Widget and keep the Widget tree cleaner.
+These are _quality of life_ properties to help you setup a Widget and keep the Widget tree cleaner.
 
-For example, the `HeroTag` wraps a Hero Widget with a given tag around this Widget, or the `Visible` when false wraps a Visibility Widget.
+For example, the `HeroTag` wraps a Hero Widget with a given tag around this Widget, or the `Visible`, when false, wraps a Visibility Widget.
 
 The `BuildCondition` lets you create a decision for whether a Widget should be built. For instance, a button that is only available for admin users.
 
@@ -147,4 +149,4 @@ For instance if you want to use a value from the screen's `state` Map on a prope
 
 ![image](https://github.com/HCaseira/lowder_flutter/assets/116885206/3c6185b9-62c5-4efd-8907-bbac4baf724f)
 
-In the bottom of the Editor is the Console panel, where log messages and data from the Editor and the Flutter Client are displayed. 
+At the bottom of the Editor is the Console panel, where log messages and data from the Editor and Flutter Client are displayed. 
